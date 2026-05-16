@@ -1,0 +1,32 @@
+{
+  "name": "comptech-website",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "prebuild": "node -e \"const fs=require('fs'); if(!fs.existsSync('src/app')){console.error('\\nERROR: src/app missing. On Vercel set Root Directory to comptech-website, or push the full comptech-website folder with src/.\\n'); process.exit(1)}\"",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "flowbite": "^4.0.2",
+    "flowbite-react": "^0.12.17",
+    "next": "^16.2.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
